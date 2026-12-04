@@ -39,6 +39,9 @@ if test -d $HOME/go/bin
     fish_add_path $HOME/go/bin # global default
 end
 
+if test -d /opt/homebrew/opt/rustup/bin
+    fish_add_path /opt/homebrew/opt/rustup/bin # global default
+end
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 if test -f $HOME/.local/miniconda3/bin/conda
