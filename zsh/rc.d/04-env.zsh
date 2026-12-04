@@ -52,9 +52,6 @@ if command -v /opt/homebrew/bin/brew > /dev/null; then
   export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.ustc.edu.cn/brew.git"
   export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
 
-  if [[ -f $HOMEBREW_PREFIX/bin/conda ]]; then
-      znap eval conda-init "$HOMEBREW_PREFIX/bin/conda 'shell.zsh' hook $argv"
-  fi
 fi
 
 
@@ -78,3 +75,4 @@ fi
 if [[ -f $HOME/.cargo/env ]]; then
     . $HOME/.cargo/env
 fi
+
