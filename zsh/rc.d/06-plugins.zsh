@@ -10,7 +10,6 @@ local -a plugins=(
     zsh-users/zsh-syntax-highlighting   # Command-line syntax highlighting
     marlonrichert/zsh-edit              # Better keyboard shortcuts
     marlonrichert/zsh-hist              # Edit history from the command line.
-    marlonrichert/zcolors               # Colors for completions and Git
     # marlonrichert/zsh-autocomplete    # Real-time type-ahead completion
     Aloxaf/fzf-tab                      # completion through fzf
     skywind3000/z.lua                   # A new cd command that helps you navigate faster by learning your habits
@@ -47,7 +46,7 @@ znap source ohmyzsh/ohmyzsh plugins/copybuffer # <C-o> to copy cli content
 
 # `znap eval <name> '<command>'` is like `eval "$( <command> )"` but with
 # caching and compilation of <command>'s output, making it ~10 times faster.
-znap eval zcolors zcolors   # Extra init code needed for zcolors.
+znap eval marlonrichert/zcolors './zcolors'   # Colors for completions and Git
 
 export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#bcbcbc,bg=#444444,underline"
 
